@@ -1,0 +1,25 @@
+mobile-issue-tracker-pwa/
+├─ public/
+│   ├─ index.html
+│   └─ pwa-icon.png           # Placeholder app icon for PWA
+├─ src/
+│   ├─ main.jsx
+│   ├─ index.css
+│   ├─ App.jsx
+│   ├─ components/
+│   │   ├─ OfflineIssueForm.jsx
+│   │   ├─ IssueTable.jsx
+│   │   ├─ OfflineQRScanner.jsx
+│   │   ├─ AdminPanel.jsx
+│   │   └─ Filters.jsx
+│   ├─ services/
+│   │   ├─ supabase.js
+│   │   ├─ offlineDB.js
+│   │   └─ offlineSync.js
+├─ .gitignore
+├─ package.json
+├─ vite.config.js
+├─ tailwind.config.js
+├─ postcss.config.js
+├─ README.md
+└─ .env.example
